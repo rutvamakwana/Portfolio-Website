@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rutva Makwana | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar" id="navbar">
+    <div class="logo">Rutva<span>.</span></div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="theme-btn" id="themeBtn" title="Toggle Dark/Light Mode"></button>
+           <i class="fas fa-moon" id="themeIcon"></i>
+    <button class="hamburger" id="hamburger">&#9776;</button>
+  </nav>
+
+
+  <section class="hero" id="home">
+    <div class="hero-text">
+      <p>Hello, I'm</p>
+      <h1>Rutva Makwana</h1>
+      <h2>Data Science Student &amp; Web Developer</h2>
+      <p class="bio">MSc Data Science @ University of Surrey. Passionate about Python, web development, and AI.</p>
+      <a href="#projects" class="btn">View My Work</a>
+      <a href="#contact" class="btn btn-outline">Contact Me</a>
+    </div>
+  </section>
+
+  <!-- About  -->
+  <section class="section" id="about">
+    <h2 class="section-title">About Me</h2>
+    <div class="about-box">
+      <p>
+        I'm a motivated Master's student in <strong>Data Science at the University of Surrey</strong>, 
+        with a B.Tech in Computer Science from Sal Engineering & Technical Institute (GTU), India.
+        I have hands-on experience in Python development, web technologies, and database management 
+        through internships at Spectrics Solutions and Appliquier Technologies.
+      </p>
+      <div class="about-info">
+        <div><i class="fas fa-map-marker-alt"></i> Reading, Berkshire, UK</div>
+        <div><i class="fas fa-envelope"></i> rutvamakwana.26@gmail.com</div>
+        <div><i class="fab fa-linkedin"></i> linkedin.com/in/rutva-makwana</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section class="section bg-light" id="skills">
+    <h2 class="section-title">Skills</h2>
+    <div class="skills-grid">
+      <div class="skill-card">
+        <h3>Languages</h3>
+        <p>Python · JavaScript · PHP · C · Java · SQL</p>
+      </div>
+      <div class="skill-card">
+        <h3>Web Technologies</h3>
+        <p>HTML5 · CSS3 · ReactJS · ASP.NET · Django</p>
+      </div>
+      <div class="skill-card">
+        <h3>Databases</h3>
+        <p>MySQL · MS SQL · Oracle</p>
+      </div>
+      <div class="skill-card">
+        <h3>Data Science</h3>
+        <p>Pandas · Matplotlib · Data Analysis · Big Data · AI/ML</p>
+      </div>
+      <div class="skill-card">
+        <h3>Tools</h3>
+        <p>Git · GitHub · VS Code · MS Office</p>
+      </div>
+      <div class="skill-card">
+        <h3>Soft Skills</h3>
+        <p>Problem Solving · Teamwork · Communication · Time Management</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section class="section" id="projects">
+    <h2 class="section-title">Projects</h2>
+    <div class="projects-grid">
+
+      <div class="project-card">
+        <h3>Virtual Shop</h3>
+        <p>An e-commerce website with product browsing, searching, and purchasing. Built following the full SDLC lifecycle.</p>
+        <div class="tags">
+          <span>ASP.NET</span><span>HTML/CSS</span><span>JavaScript</span><span>MS SQL</span>
+        </div>
+        <a href="#" class="btn small">GitHub</a>
+      </div>
+
+      <div class="project-card">
+        <h3>Freelance Web App</h3>
+        <p>A platform connecting employees and employers with a free learning section for all users.</p>
+        <div class="tags">
+          <span>HTML/CSS</span><span>PHP</span><span>MySQL</span>
+        </div>
+        <a href="#" class="btn small">GitHub</a>
+      </div>
+
+      <div class="project-card">
+        <h3>Data Analysis Pipeline</h3>
+        <p>A Python-based pipeline for data wrangling and visualisation using Pandas and Matplotlib.</p>
+        <div class="tags">
+          <span>Python</span><span>Pandas</span><span>Matplotlib</span>
+        </div>
+        <a href="#" class="btn small">GitHub</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Certification -->
+  <section class="section bg-light" id="certifications">
+    <h2 class="section-title">Certifications</h2>
+    <div class="certs-list">
+      <div class="cert-item"><i class="fas fa-certificate"></i> Big Data Analytics — SimpliLearn</div>
+      <div class="cert-item"><i class="fas fa-code"></i> C Programming — IANT</div>
+      <div class="cert-item"><i class="fas fa-utensils"></i> Food & Hygiene — Certified</div>
+      <div class="cert-item"><i class="fas fa-allergies"></i> Food Allergy & Intolerance — Certified</div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section" id="contact">
+    <h2 class="section-title">Contact Me</h2>
+    <div class="contact-wrapper">
+      <div class="contact-info">
+        <p>Feel free to reach out for collaborations or opportunities!</p>
+        <p><i class="fas fa-envelope"></i> rutvamakwana.26@gmail.com</p>
+        <p><i class="fab fa-linkedin"></i> linkedin.com/in/rutva-makwana</p>
+        <p><i class="fab fa-github"></i> github.com/rutva</p>
+      </div>
+      <form id="contactForm" class="contact-form">
+        <input type="text" id="name" placeholder="Your Name" />
+        <span class="error" id="nameErr"></span>
+        <input type="email" id="email" placeholder="Your Email" />
+        <span class="error" id="emailErr"></span>
+        <textarea id="message" rows="4" placeholder="Your Message"></textarea>
+        <span class="error" id="msgErr"></span>
+        <button type="submit" class="btn">Send Message</button>
+        <p class="success" id="successMsg">✅ Message sent successfully!</p>
+      </form>
+    </div>
+  </section>
+
+  
+  <footer>
+    <p>© 2026 Rutva Makwana · Built with HTML, CSS &amp; JavaScript</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
